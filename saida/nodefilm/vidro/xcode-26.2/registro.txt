@@ -1,0 +1,3 @@
+The data couldn’t be read because it isn’t in the correct format.
+/* com.apple.actool.notices */
+warning: Icon export exited with status 255, signal 0

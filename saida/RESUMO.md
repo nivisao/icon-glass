@@ -1,0 +1,29 @@
+# Icone de vidro: 26.7.3
+- recusado: nodefilm, vidro, Xcode 26.0.1: 
+- recusado: nodefilm, vidro-com-png, Xcode 26.0.1: 
+- recusado: nodefilm, sem-refracao, Xcode 26.0.1: 
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.0.1: 
+- recusado: nodefilm, vidro, Xcode 26.1.1: 
+- recusado: nodefilm, vidro-com-png, Xcode 26.1.1: 
+- recusado: nodefilm, sem-refracao, Xcode 26.1.1: 
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.1.1: 
+- recusado: nodefilm, vidro, Xcode 26.2: 
+- recusado: nodefilm, vidro-com-png, Xcode 26.2: 
+- recusado: nodefilm, sem-refracao, Xcode 26.2: 
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.2: 
+- recusado: nodefilm, vidro, Xcode 26.3: 
+- recusado: nodefilm, vidro-com-png, Xcode 26.3: 
+- recusado: nodefilm, sem-refracao, Xcode 26.3: 
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.3: 
+- recusado: nodefilm, vidro, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, vidro-com-png, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, vidro, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, vidro-com-png, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, vidro, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, vidro-com-png, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: nodefilm, sem-refracao-com-png, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]

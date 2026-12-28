@@ -1,0 +1,5 @@
+- nodefilm, com-refracao, Xcode 26.6: recusado
+- nodefilm, sem-a-linha, Xcode 26.6: PASSOU
+- nodefilm, cor-exata, Xcode 26.6: PASSOU
+- vhs, sem-a-linha, Xcode 26.6: PASSOU
+- vhs, cor-exata, Xcode 26.6: PASSOU

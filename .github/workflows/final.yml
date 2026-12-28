@@ -1,7 +1,7 @@
 name: Icone corrigido
 on:
   push:
-    branches: [final]
+    branches: [apps]
 permissions:
   contents: write
 jobs:
@@ -28,4 +28,4 @@ jobs:
           git rm -rfq --cached .
           git add -f saida
           git commit -qm "Icone corrigido $N"
-          git push -qf origin HEAD:refs/heads/final-$N
+          git push -qf origin HEAD:refs/heads/apps-$N

@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, xcode-27]
+        mac: [xcode-27, macos-26-intel, macos-26]
         app: [nodefilm, vhs]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 30

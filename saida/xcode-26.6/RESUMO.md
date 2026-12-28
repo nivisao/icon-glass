@@ -1,0 +1,3 @@
+- nodecam, com-refracao, Xcode 26.6: recusado
+- nodecam, cor-exata, Xcode 26.6: PASSOU
+- cacador, cor-exata, Xcode 26.6: PASSOU

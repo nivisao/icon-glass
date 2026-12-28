@@ -1,0 +1,28 @@
+name: Busca do pedaco recusado
+on:
+  push:
+    branches: [busca]
+permissions:
+  contents: write
+jobs:
+  busca:
+    strategy:
+      fail-fast: false
+      matrix:
+        icone: ["nodefilm vidro", "nodefilm sem-refracao", "vhs vidro"]
+    runs-on: macos-26-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 busca.py ${{ matrix.icone }} 26.6
+      - name: Guardar o resultado
+        if: always()
+        run: |
+          N=$(echo "${{ matrix.icone }}" | tr ' ' '-')
+          git config user.name NodeCam
+          git config user.email nodecam@users.noreply.github.com
+          git checkout -q --orphan r
+          git rm -rfq --cached .
+          git add -f saida
+          git commit -qm "Busca $N"
+          git push -qf origin HEAD:refs/heads/busca-$N

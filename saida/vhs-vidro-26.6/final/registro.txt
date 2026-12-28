@@ -1,0 +1,7 @@
+/* com.apple.actool.compilation-results */
+/Users/runner/work/icon-glass/icon-glass/saida/vhs-vidro-26.6/final/AppIcon60x60@2x.png
+/Users/runner/work/icon-glass/icon-glass/saida/vhs-vidro-26.6/final/AppIcon76x76@2x~ipad.png
+/Users/runner/work/icon-glass/icon-glass/saida/vhs-vidro-26.6/final/Assets.car
+/Users/runner/work/icon-glass/icon-glass/saida/vhs-vidro-26.6/final/p.plist
+
+2026-12-28 03:45:19.594 AssetCatalogSimulatorAgent[9641:32411] The filter 'CIPortraitEffectSpillCorrection' is not implemented in the bundle at /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreImage/PortraitFilters.cifilter.

@@ -1,0 +1,16 @@
+- base (todas as pecas, sem enfeite): PASSOU
+- cor do fundo [original]: PASSOU
+- vidro nas pecas [original]: PASSOU
+- nome dos grupos [original]: PASSOU
+- brilho (specular) [original]: PASSOU
+- luz (lighting) [original]: PASSOU
+- translucidez [original]: PASSOU
+- sombra clara [original]: PASSOU
+- espaco de cor do SVG [srgb]: recusado: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- espaco de cor do SVG [display-p3]: PASSOU
+- pecas no escuro [original]: PASSOU
+- pecas no tingido [original]: PASSOU
+- fundo claro e escuro [original]: PASSOU
+- sombra por aparencia [original]: PASSOU
+- FINAL: PASSOU
+- ferramenta de foto: True

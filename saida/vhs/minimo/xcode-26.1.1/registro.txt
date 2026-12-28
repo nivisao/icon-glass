@@ -1,0 +1,5 @@
+/* com.apple.actool.errors */
+error: No simulator runtime version from ["23C54", "23E254a", "23F77"] available to use with iphonesimulator SDK version 23B77
+/* com.apple.actool.compilation-results */
+/Users/runner/work/icon-glass/icon-glass/saida/vhs/minimo/xcode-26.1.1/p.plist
+

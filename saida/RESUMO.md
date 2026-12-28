@@ -1,0 +1,22 @@
+# Icone de vidro: 26.7.3
+- recusado: vhs, minimo, Xcode 26.0.1: error: No simulator runtime version from ["23C54", "23E254a", "23F77"] available to use with iphonesimulator SDK version 23A339
+- recusado: vhs, vidro, Xcode 26.0.1: 
+- recusado: vhs, vidro-com-png, Xcode 26.0.1: 
+- recusado: vhs, minimo, Xcode 26.1.1: error: No simulator runtime version from ["23C54", "23E254a", "23F77"] available to use with iphonesimulator SDK version 23B77
+- recusado: vhs, vidro, Xcode 26.1.1: 
+- recusado: vhs, vidro-com-png, Xcode 26.1.1: 
+- PASSOU: vhs, minimo, Xcode 26.2 (partes de vidro: 18)
+- recusado: vhs, vidro, Xcode 26.2: 
+- recusado: vhs, vidro-com-png, Xcode 26.2: 
+- PASSOU: vhs, minimo, Xcode 26.3 (partes de vidro: 18)
+- recusado: vhs, vidro, Xcode 26.3: 
+- recusado: vhs, vidro-com-png, Xcode 26.3: 
+- PASSOU: vhs, minimo, Xcode 26.4.1 (partes de vidro: 18)
+- recusado: vhs, vidro, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: vhs, vidro-com-png, Xcode 26.4.1: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- PASSOU: vhs, minimo, Xcode 26.5 (partes de vidro: 18)
+- recusado: vhs, vidro, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: vhs, vidro-com-png, Xcode 26.5: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- PASSOU: vhs, minimo, Xcode 26.6 (partes de vidro: 18)
+- recusado: vhs, vidro, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]
+- recusado: vhs, vidro-com-png, Xcode 26.6: error: Exception while running actool: *** -[__NSPlaceholderArray initWithObjects:count:]: attempt to insert nil object from objects[0]

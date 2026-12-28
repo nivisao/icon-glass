@@ -1,0 +1,22 @@
+name: Icone de vidro
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  vidro:
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, xcode-27]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash testar.sh
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: vidro-${{ matrix.mac }}
+          path: saida

@@ -1,28 +1,31 @@
-name: Busca do pedaco recusado
+name: Icone corrigido
 on:
   push:
-    branches: [busca]
+    branches: [final]
 permissions:
   contents: write
 jobs:
-  busca:
+  final:
     strategy:
       fail-fast: false
       matrix:
-        icone: ["nodefilm vidro", "nodefilm sem-refracao", "vhs vidro"]
-    runs-on: macos-26-intel
+        include:
+          - { mac: macos-26-intel, xcode: "26.6" }
+          - { mac: xcode-27, xcode: "27.2" }
+          - { mac: xcode-27, xcode: "27.3" }
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
-      - run: python3 busca.py ${{ matrix.icone }} 26.6
+      - run: python3 final.py ${{ matrix.xcode }}
       - name: Guardar o resultado
         if: always()
         run: |
-          N=$(echo "${{ matrix.icone }}" | tr ' ' '-')
+          N="xcode-${{ matrix.xcode }}"
           git config user.name NodeCam
           git config user.email nodecam@users.noreply.github.com
           git checkout -q --orphan r
           git rm -rfq --cached .
           git add -f saida
-          git commit -qm "Busca $N"
-          git push -qf origin HEAD:refs/heads/busca-$N
+          git commit -qm "Icone corrigido $N"
+          git push -qf origin HEAD:refs/heads/final-$N

@@ -3,9 +3,19 @@
     "refractivity"
   ],
   "color-space-for-untagged-svg-colors": "srgb",
-  "fill": {
-    "solid": "srgb:0.04706,0.03529,0.03137,1.00000"
-  },
+  "fill-specializations": [
+    {
+      "value": {
+        "solid": "srgb:0.04706,0.03529,0.03137,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "solid": "srgb:0.04706,0.03529,0.03137,1.00000"
+      }
+    }
+  ],
   "groups": [
     {
       "layers": [

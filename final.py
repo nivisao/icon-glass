@@ -19,7 +19,7 @@ def exato(d, src):
             s = [x for x in l.get("fill-specializations", []) if "appearance" in x]
             k = cor(f"{src}/Assets/{l['image-name']}")
             if k: l["fill-specializations"] = [{"value": {"solid": k}}] + s
-for app in ("nodecam", "libreel", "cacador"):
+for app in ("nodecam", "cacador"):
     src = f"icones/{app}/vidro/AppIcon.icon"; O = json.load(open(src + "/icon.json")); ios = open(f"icones/{app}/ios-minimo").read().strip()
     cat = f"{T}/{app}.xcassets"; 
     if os.path.isdir(f"icones/{app}/Assets.xcassets"): shutil.copytree(f"icones/{app}/Assets.xcassets", cat); shutil.rmtree(cat + "/AppIcon.appiconset")
